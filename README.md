@@ -1,165 +1,121 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Tirth Patel — Full-Stack Developer" width="100%" />
+# Tirth Patel
 
-### I build products — and I care about the systems behind them.
+**Full-Stack Developer** &nbsp;·&nbsp; **Backend Engineering** &nbsp;·&nbsp; **System Design**
 
-**Mathematics & Computing @ BIT Mesra** &nbsp;·&nbsp; **Class of 2029** &nbsp;·&nbsp; **Open to internships**
+`Mathematics & Computing @ BIT Mesra` &nbsp; `Class of 2029`
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-new-tau-sepia.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirth-patel-499647310/)
+*Building useful products and understanding the engineering that makes them work.*
 
-**Email:** [pateltirth6745@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=pateltirth6745%40gmail.com)
+<a href="https://portfolio-new-tau-sepia.vercel.app/" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/tirth-patel-499647310/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pateltirth6745@gmail.com" title="Email me at pateltirth6745@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## `01 /` About me
+### About
 
-I'm a full-stack developer who enjoys taking an idea from a blank repository to a working product. Most of my work sits at the intersection of **clean interfaces, reliable backends, and thoughtful data design**.
+I'm a developer who likes taking ideas from a blank repository to a working application. I enjoy frontend craft, but I'm especially interested in what happens **behind the interface**: efficient database access, background jobs, real-time events, caching, authentication, and reliable APIs.
 
-I particularly like the problems you encounter *after* a CRUD app starts growing: **caching, queues, concurrency, authentication, database integrity, and real-time updates**.
+- **Currently building with:** Next.js, TypeScript, Node.js, PostgreSQL, Redis
+- **Currently exploring:** System design and AI engineering, including RAG
+- **Open to:** Full-stack and backend internship opportunities
 
-- 🧩 **Building with:** Next.js, TypeScript, Node.js, PostgreSQL and Redis
-- 🔍 **Exploring:** System design, backend engineering, and AI/RAG applications
-- 🎓 **Studying:** B.Tech in Mathematics & Computing, BIT Mesra
-- 🤝 **Interested in:** Full-stack / backend internships and open-source collaboration
+### Tech stack
 
-## `02 /` My toolkit
+**Frontend**
 
-<div align="center">
+`TypeScript` · `JavaScript` · `React` · `Next.js` · `Tailwind CSS`
 
-**Languages & UI**
+**Backend & data**
 
-<img src="https://skillicons.dev/icons?i=ts,js,cpp,react,nextjs,tailwind&theme=dark" alt="TypeScript, JavaScript, C++, React, Next.js, Tailwind CSS" />
+`Node.js` · `Express` · `PostgreSQL` · `Drizzle ORM` · `Redis` · `BullMQ` · `Better Auth`
 
-**Backend, data & tools**
+**Tooling**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis,git,github,vercel&theme=dark" alt="Node.js, Express, PostgreSQL, Redis, Git, GitHub, Vercel" />
+`Git` · `GitHub` · `Vercel` · `C++`
 
-<sub>Also working with Drizzle ORM · BullMQ · Better Auth · TanStack Query · Zod</sub>
+### Selected work
 
-</div>
-
-## `03 /` Things I've built
-
-<!-- GitHub renders these as two-column project cards on wider screens. -->
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 [ZipLink](https://github.com/Tirthpatel20/SHORTIFY-URL-SHORTNER-)
+**01 / [ZipLink](https://github.com/Tirthpatel20/SHORTIFY-URL-SHORTNER-)**
 
-**URL shortening, with the interesting backend bits.**
+*URL shortener · Real-time analytics*
 
-A production-deployed URL shortener with analytics streamed in real time.
+A full-stack URL shortener with Redis-backed redirects, background click processing, and live analytics.
 
-`Next.js` `PostgreSQL` `Redis` `BullMQ` `SSE`
+**Engineering highlights**
+- Cache-aside redirects and rate limiting
+- BullMQ workers for asynchronous tracking
+- Redis Pub/Sub and Server-Sent Events
 
-- Cache-aside redirects and per-user rate limiting
-- Background click processing with BullMQ workers
-- Redis Pub/Sub → Server-Sent Events → live analytics
+`Next.js` `PostgreSQL` `Redis` `BullMQ`
 
-[**Source →**](https://github.com/Tirthpatel20/SHORTIFY-URL-SHORTNER-) · [**Live app ↗**](https://shortifyy-url.vercel.app/)
+[Source](https://github.com/Tirthpatel20/SHORTIFY-URL-SHORTNER-) · [Live demo](https://shortifyy-url.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [SemesterSync](https://github.com/Tirthpatel20/Semester-Sync-v2)
+**02 / [SemesterSync](https://github.com/Tirthpatel20/Semester-Sync-v2)**
 
-**One home for the academic semester.**
+*Student productivity · Academic dashboard*
 
-An academic companion for attendance, subjects, assessments, and progress.
+A semester companion for managing attendance, subjects, assessments, and academic progress.
+
+**Engineering highlights**
+- Attendance targets and subject tracking
+- Authentication with Google sign-in
+- Responsive, installable PWA
 
 `Next.js` `TypeScript` `Drizzle` `Better Auth`
 
-- Subject-level attendance and target calculations
-- Assessment tracking and progress dashboards
-- Google sign-in, secure sessions, responsive PWA
-
-[**Source →**](https://github.com/Tirthpatel20/Semester-Sync-v2) · [**Live app ↗**](https://semestersynnc.vercel.app/)
+[Source](https://github.com/Tirthpatel20/Semester-Sync-v2) · [Live demo](https://semestersynnc.vercel.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🩺 [Medrella](https://github.com/Tirthpatel20/Medrella-appointment-booking-application-PearlThought)
+**03 / [Medrella](https://github.com/Tirthpatel20/Medrella-appointment-booking-application-PearlThought)**
 
-**Doctor appointments without double-booking.**
+*Healthcare scheduling · Full-stack booking*
 
-A full-stack patient-and-doctor booking workflow.
+A doctor discovery and appointment platform built around reliable booking workflows, role-based access, and database integrity.
+
+**Engineering highlights:** Doctor availability and verification · Appointment management · Transactions, row locking, and constraints to prevent duplicate bookings
 
 `Next.js` `PostgreSQL` `Drizzle` `Better Auth`
 
-- Doctor discovery, verification and availability
-- Role-based booking and appointment management
-- Transactions, row locking and uniqueness constraints
-
-[**Source →**](https://github.com/Tirthpatel20/Medrella-appointment-booking-application-PearlThought) · [**Live app ↗**](https://medrella-appointment-booking-applic-alpha.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 [Finance Club Website](https://github.com/Tirthpatel20/Finance-Club-New-Website-2024)
-
-**A digital home for Finance Club, BIT Mesra.**
-
-A responsive website for events, people and club updates, built as part of a team project.
-
-`React` `Vite` `Tailwind CSS` `Framer Motion`
-
-- Event and announcement sections
-- Team pages and finance-related content
-- Interactive design and smooth motion
-
-[**Source →**](https://github.com/Tirthpatel20/Finance-Club-New-Website-2024)
+[Source](https://github.com/Tirthpatel20/Medrella-appointment-booking-application-PearlThought) · [Live demo](https://medrella-appointment-booking-applic-alpha.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-## `04 /` What I'm learning next
+### Where I'm heading
 
-<table>
-<tr>
-<td width="33%" valign="top">
+**Backend systems** — deeper into caching, queues, concurrency, and scaling.
 
-**⚙️ Backend depth**
+**System design** — learning how to make trade-offs between performance, simplicity, and reliability.
 
-Caching strategies, reliable queues, concurrency, and APIs that behave well under load.
-
-</td>
-<td width="33%" valign="top">
-
-**🏗️ System design**
-
-Trade-offs, bottlenecks, and how pieces fit together as applications scale.
-
-</td>
-<td width="33%" valign="top">
-
-**🤖 AI engineering**
-
-RAG, retrieval pipelines, and integrating genuinely useful AI features into products.
-
-</td>
-</tr>
-</table>
+**AI engineering** — exploring retrieval-augmented generation and practical AI integrations.
 
 ---
 
 <div align="center">
 
-### Have an interesting problem to solve?
+**Have something interesting in mind?**
 
-I'm always up for building something useful, learning from good engineers, and collaborating on ambitious ideas.
+I'm always interested in collaborating, learning, and building useful software.
 
-[**Explore my repositories**](https://github.com/Tirthpatel20?tab=repositories) &nbsp;·&nbsp; [**See my portfolio**](https://portfolio-new-tau-sepia.vercel.app/) &nbsp;·&nbsp; [**Connect on LinkedIn**](https://www.linkedin.com/in/tirth-patel-499647310/)
+<a href="mailto:pateltirth6745@gmail.com" title="Email Tirth Patel"><img src="https://img.shields.io/badge/Let's_talk-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email me" /></a>
 
-<br/>
-
-
+[All repositories](https://github.com/Tirthpatel20?tab=repositories) · [Portfolio](https://portfolio-new-tau-sepia.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tirth-patel-499647310/)
 
 </div>
