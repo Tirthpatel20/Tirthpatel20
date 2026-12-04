@@ -10,7 +10,7 @@
 
 <a href="https://portfolio-new-tau-sepia.vercel.app/" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/tirth-patel-499647310/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:pateltirth6745@gmail.com" title="Email me at pateltirth6745@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=pateltirth6745%40gmail.com" title="Email me at pateltirth6745@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -114,7 +114,7 @@ A doctor discovery and appointment platform built around reliable booking workfl
 
 I'm always interested in collaborating, learning, and building useful software.
 
-<a href="mailto:pateltirth6745@gmail.com" title="Email Tirth Patel"><img src="https://img.shields.io/badge/Let's_talk-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=pateltirth6745%40gmail.com" title="Email Tirth Patel"><img src="https://img.shields.io/badge/Let's_talk-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email me" /></a>
 
 [All repositories](https://github.com/Tirthpatel20?tab=repositories) · [Portfolio](https://portfolio-new-tau-sepia.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tirth-patel-499647310/)
 
