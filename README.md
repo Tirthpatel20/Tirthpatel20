@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1e3a8a,100:38bdf8&text=Tirth%20Patel&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Backend%20%26%20System%20Design&descAlignY=60&descSize=16&animation=fadeIn" alt="Tirth Patel — Full-Stack Developer" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Tirth Patel — Full-Stack Developer" width="100%" />
 
 ### I build products — and I care about the systems behind them.
 
@@ -8,7 +8,8 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-new-tau-sepia.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirth-patel-499647310/)
-[![Email](https://img.shields.io/badge/SAY_HELLO-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pateltirth674@gmail.com)
+
+**Email:** [pateltirth6745@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=pateltirth6745%40gmail.com)
 
 </div>
 
@@ -159,6 +160,6 @@ I'm always up for building something useful, learning from good engineers, and c
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0f172a,50:1e3a8a,100:38bdf8" alt="" width="100%" />
+
 
 </div>
